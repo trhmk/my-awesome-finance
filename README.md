@@ -102,6 +102,7 @@ Entries are sorted by GitHub stars within each section.
 - [massive-com/client-python](https://github.com/massive-com/client-python) - The official Python client library for the Massive.com REST and WebSocket API. ⭐ 1.5k.
 - [virattt/financial-datasets](https://github.com/virattt/financial-datasets) - Financial datasets for LLMs 🧪. ⭐ 438.
 - [pyth-network/pyth-client-js](https://github.com/pyth-network/pyth-client-js) - JavaScript API for on-chain pyth account structure. ⭐ 108.
+- [na77tech-creator/aikstockdata](https://github.com/na77tech-creator/aikstockdata) - Free hosted remote MCP server for Korean equities (KOSPI/KOSDAQ/KONEX confirmed closes, DART disclosures, earnings); no API key.
 
 ## AI Skills, Plugins & Connectors
 

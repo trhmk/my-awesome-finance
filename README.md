@@ -114,6 +114,7 @@ Entries are sorted by GitHub stars within each section.
 - [Jakeschincariol/trader-skill](https://github.com/Jakeschincariol/trader-skill) - 11 Claude skills that copy the investors you trust, watch the news and Congress, size every trade to your budget, and never place an order without your yes. ⭐ 1.4k.
 - [wshobson/maverick-mcp](https://github.com/wshobson/maverick-mcp) - Stock market MCP server for Yahoo Finance data, technical analysis, portfolio tracking, and Python backtesting. Runs locally with no API key for core tools. ⭐ 719.
 - [kukapay/crypto-skills](https://github.com/kukapay/crypto-skills) - A collection of specialized AI agent skills focused on cryptocurrency and Blockchain operations. ⭐ 37.
+- [neomundi-io/neomundi-integrations](https://github.com/neomundi-io/neomundi-integrations) - Includes a FinRobot connector for measuring financial question-answering workflows. ⭐ 0.
 
 ## Prediction Markets
 
